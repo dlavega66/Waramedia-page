@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es"> <!-- Idioma del documento: español -->
+<head>  <!-- Comienza la sección HEAD: configuración general (no visible) -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />   <!-- Hace que la página sea responsive en móviles -->
+  <title>Contacto - Replica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />   <!-- Conecta el archivo CSS externo -->
+</head>
+
+<!-- BODY contiene TODO el contenido visible de la página -->
+<body>
+  <main class="page"> <!-- MAIN es el contenedor principal de la página -->
+    <section class="contact"> <!-- Sección de contacto general -->
+      <div class="hero">
+        <h1 class="hero__title">CONTACTO GENERAL</h1>
+        <p class="hero__subtitle">
+          ¿Tienes una pregunta sobre casting, prensa o cualquier tema general?<br />
+          Rellena el formulario.
+        </p>
+      </div>
+
+      <div class="grid"> <!-- Contenedor en formato GRID (2 columnas) -->
+
+        <!-- ================= COLUMNA IZQUIERDA ================= -->
+        <aside class="left">
+
+          <article class="info-card">
+            <div class="icon">
+              <!-- mail -->
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm0 2 8 5 8-5"
+                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <!-- panel gris interno -->
+            <div class="info-body">
+              <div class="info-card__title">EMAIL</div>
+              <a class="info-card__value" href="mailto:info@wuaramedia.com">info@wuaramedia.com</a>
+              <div class="info-card__hint">RESPUESTA EN 24H</div>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="icon">
+              <!-- phone -->
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2c-9.7-.9-17.4-8.6-18.3-18.3A2 2 0 0 1 3.5 1h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7l-1.4 1.4a16 16 0 0 0 6.7 6.7l1.4-1.4a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.7 2Z"
+                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <!-- panel gris interno -->
+            <div class="info-body">
+              <div class="info-card__title">LLÁMANOS</div>
+              <a class="info-card__value" href="tel:+5351757553">+53 5175 7553</a>
+              <div class="info-card__hint">LUN–VIE, 9AM – 6PM</div>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="icon">
+              <!-- location -->
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s7-4.4 7-11a7 7 0 1 0-14 0c0 6.6 7 11 7 11Z"
+                      fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"
+                      fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+
+            <!-- panel gris interno -->
+            <div class="info-body">
+              <div class="info-card__title">STUDIO</div>
+              <div class="info-card__value">La Habana, Cuba</div>
+              <div class="info-card__hint">DISPONIBLE PARA VIAJES</div>
+            </div>
+          </article>
+
+          <article class="cta-card">
+            <h3 class="cta-card__title">¿BUSCAS PATROCINIO?</h3> <!-- Título secundario -->
+            <p class="cta-card__text">¿Interesado en Patrocinio o Colaboración de Marca?</p>
+            <a class="cta-card__link" href="#">
+              Ir a Página de Patrocinio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </aside>
+
+        <!-- COLUMNA DERECHA -->
+        <section class="right">
+           <!-- Sección del formulario -->
+          <div class="form-card">
+            <h2 class="form-card__title">ENVÍANOS UN MENSAJE</h2>  <!-- Subtítulo principal del formulario -->
+
+            <form class="form" action="#" method="post">
+              <div class="row">
+
+                <!--  input encapsulado -->
+                <div class="control">
+                  <input type="text" name="nombre" placeholder="Nombre Completo" />
+                </div>
+
+                <!-- input encapsulado -->
+                <div class="control">
+                  <input type="email" name="email" placeholder="Email" />
+                </div>
+              </div>
+
+              <!-- select encapsulado -->
+              <div class="control">
+                <select name="asunto">
+                  <option value="" selected>Asunto</option>
+                  <option>Casting</option>
+                  <option>Prensa</option>
+                  <option>Colaboración</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+
+              <!--  textarea encapsulado -->
+              <div class="control">
+                <textarea name="mensaje" rows="7" placeholder="Mensaje"></textarea>
+              </div>
+
+              <button class="btn" type="submit">
+                ENVIAR MENSAJE
+                <span class="btn__icon" aria-hidden="true">
+                  <!-- paper plane -->
+                  <svg viewBox="0 0 24 24">
+                    <path d="M22 2 11 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M22 2 15 22l-4-9-9-4 20-7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="logo">W</div>
+          <p>Historias que desafían la norma. Producido en Cuba para el mundo.</p>
+        </div>
+
+        <!--  Redes sociales -->
+        <div class="footer__social">
+          <a class="social" href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z"
+                    fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"
+                    fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M17.5 6.5h.01" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </a>
+
+          <a class="social" href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21.8 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.7.6A3 3 0 0 0 2.2 8.2 31 31 0 0 0 2 12a31 31 0 0 0 .2 3.8 3 3 0 0 0 2.1 2.1c1.7.6 7.7.6 7.7.6s6 0 7.7-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22 12a31 31 0 0 0-.2-3.8Z"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M10 9.5 16 12 10 14.5V9.5Z" fill="currentColor"/>
+            </svg>
+          </a>
+
+          <a class="social" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 8h2V5h-2c-2 0-4 1.6-4 4v2H8v3h2v7h3v-7h2.2l.8-3H13V9c0-.6.4-1 1-1Z"
+                    fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <small>© 2026 Wuara Media. Todos los derechos reservados.</small>
+        <nav class="footer__links">
+          <a href="#">PRIVACIDAD</a>
+          <a href="#">TÉRMINOS</a>
+          <a href="#">CONTACTO</a>
+        </nav>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

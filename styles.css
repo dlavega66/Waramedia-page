@@ -15,7 +15,6 @@ html, body{ height: 100%; }
 
 body{
   margin: 0;
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   background:
     radial-gradient(1200px 500px at 50% 10%, rgba(255,255,255,0.08), transparent 60%),
@@ -50,7 +49,7 @@ a{ color: inherit; text-decoration: none; }
   text-transform: uppercase;
   line-height: 1;
 
-  /* más claro/brillante */
+  /* más brillante */
   background: linear-gradient(180deg,
     rgba(255,255,255,1) 0%,
     rgba(255,255,255,0.92) 40%,
@@ -60,7 +59,7 @@ a{ color: inherit; text-decoration: none; }
   background-clip: text;
   color: transparent;
 
-  /* sombra suave como el original */
+  /* sombra suave */
   text-shadow:
     0 22px 70px rgba(0,0,0,0.75);
 }
@@ -150,7 +149,7 @@ a{ color: inherit; text-decoration: none; }
 
   border: 1px solid rgba(255,255,255,0.10);
 
-  /* efecto “cajita” */
+
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,0.06),
     0 10px 35px rgba(0,0,0,0.35);
@@ -213,11 +212,11 @@ a{ color: inherit; text-decoration: none; }
   gap: 16px;
 }
 
-/* ✅ Campos encapsulados (panel gris por campo) */
+/*  Campos encapsulados (panel gris por campo) */
 .control{
   border-radius: 16px;
 
-  /* panel gris más evidente */
+  /* panel gris */
   background: linear-gradient(180deg,
     rgba(255,255,255,0.07),
     rgba(255,255,255,0.03)
@@ -229,20 +228,9 @@ a{ color: inherit; text-decoration: none; }
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,0.06),
     0 10px 34px rgba(0,0,0,0.35);
-    .control input,
-.control select,
-.control textarea{
-  color: rgba(255,255,255,0.88);
 }
 
-.control input::placeholder,
-.control textarea::placeholder{
-  color: rgba(255,255,255,0.32);
-}
-
-}
-
-
+/* Estilo base para todos los campos del formulario */
 .control input,
 .control select,
 .control textarea{
@@ -250,20 +238,20 @@ a{ color: inherit; text-decoration: none; }
   border: 0;
   outline: none;
   background: transparent;
-  color: rgba(255,255,255,0.9);
+
+  font-family: inherit; /* misma fuente que el body */
   font-size: 15px;
+
+  color: rgba(255,255,255,0.88);
   padding: 6px 2px;
 }
 
-.control textarea{
-  resize: vertical;
-  min-height: 160px;
-}
-
+/* Color del placeholder (texto guía) */
 .control input::placeholder,
 .control textarea::placeholder{
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.32);
 }
+
 
 .control:focus-within{
   border-color: rgba(229,9,20,0.55);
@@ -334,7 +322,7 @@ a{ color: inherit; text-decoration: none; }
   color: white;
 }
 
-/* ✅ Redes sociales */
+/*  Redes sociales */
 .footer__social{
   display: flex;
   gap: 14px;
